@@ -1,0 +1,19 @@
+test,comparison,statistic,p_value,n_factors,p_value_raw,mean_diff,p_value_bhy,lambda_bull,lambda_crisis,lambda_neutral,note,cohens_d,n_a,n_b,mean_lambda,std_lambda,median_lambda,mean_half_life,n_bootstrap_total
+paired_friedman,bull vs crisis vs neutral,0.857142857142847,0.6514390575310589,7.0,,,,,,,,,,,,,,,
+paired_wilcoxon_posthoc,bull vs crisis,9.0,,7.0,0.46875,0.01223794501768015,0.8593749999999999,,,,,,,,,,,,
+paired_wilcoxon_posthoc,bull vs neutral,8.0,,7.0,0.375,-0.02138229532056792,0.8593749999999999,,,,,,,,,,,,
+paired_wilcoxon_posthoc,crisis vs neutral,9.0,,7.0,0.46875,-0.033620240338248064,0.8593749999999999,,,,,,,,,,,,
+per_factor_median_lambda,momentum_12_1,,,,,,,0.01644582246935096,0.03797134827379092,0.012564576610190756,,,,,,,,,
+per_factor_median_lambda,short_term_rev,,,,,,,0.0502564428086419,0.042186548692131454,0.09778932073738261,,,,,,,,,
+per_factor_median_lambda,size_lnprice,,,,,,,0.011551600235600753,0.010711813244593728,0.09065183016098932,,,,,,,,,
+per_factor_median_lambda,low_vol,,,,,,,0.02175286345535111,0.05013930842083187,0.03941128188096875,,,,,,,,,
+per_factor_median_lambda,value_hml,,,,,,,0.04077000170408001,0.026485458133916798,0.026979788726115145,,,,,,,,,
+per_factor_median_lambda,quality_rmw,,,,,,,0.1139496327086814,0.03952960110370264,0.19570903012547144,,,,,,,,,
+per_factor_median_lambda,investment_cma,,,,,,,0.07664107538585976,0.03867774577483743,0.017937677770423304,,,,,,,,,
+pooled_anova (reference only),bull vs crisis vs neutral,326.325589711086,5.393469984885125e-139,,,,,,,,inflated by large N from cross-factor pooling,,,,,,,,
+pooled_welch_t (reference only),bull vs crisis,19.64463599962231,1.5318010112135453e-83,,,,,,,,,0.4097474007452439,4676.0,4239.0,,,,,
+pooled_welch_t (reference only),bull vs neutral,-13.238092569970972,2.4191441460244136e-39,,,,,,,,,-0.2919547714327061,4676.0,4047.0,,,,,
+pooled_welch_t (reference only),crisis vs neutral,-21.142825876866606,1.994532460672321e-94,,,,,,,,,-0.4697966245590411,4239.0,4047.0,,,,,
+regime_summary,bull,,,,,,,,,,,,,,0.06184757012362762,0.06912978519603188,0.05046348843524948,328.4659715161147,4676.0
+regime_summary,crisis,,,,,,,,,,,,,,0.039937632243260975,0.030651968090030447,0.03177139729759976,105.2276180047327,4239.0
+regime_summary,neutral,,,,,,,,,,,,,,0.10317708276910773,0.18788375791206427,0.030987643706697245,179.56055746858425,4047.0
